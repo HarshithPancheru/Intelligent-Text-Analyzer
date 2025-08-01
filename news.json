@@ -1,0 +1,452 @@
+[
+    {
+        "id": 1,
+        "title": "Global Tech Giant 'Innovate Inc.' Launches New AI Chip",
+        "date": "2025-07-21",
+        "content": "Innovate Inc. today announced the release of its groundbreaking 'Quantum' AI chip, which promises to be 10 times faster than any existing processor. The launch event, held in Silicon Valley, drew thousands of tech enthusiasts. The company's CEO, Jane Doe, stated that this chip will revolutionize data centers and personal computing."
+    },
+    {
+        "id": 2,
+        "title": "UN Climate Summit in Geneva Ends with Historic Accord",
+        "date": "2025-07-21",
+        "content": "The United Nations Climate Summit concluded today in Geneva, with 150 nations signing the 'Geneva Climate Accord.' The agreement sets aggressive new targets for reducing carbon emissions by 2040 and establishes a multi-trillion dollar fund to aid developing nations in transitioning to green energy."
+    },
+    {
+        "id": 3,
+        "title": "Global Markets Surge After Pacific Trade Agreement is Finalized",
+        "date": "2025-07-21",
+        "content": "Stock markets around the world saw significant gains after the finalization of the Trans-Pacific Trade Agreement (TPTA). The Dow Jones Industrial Average closed up 500 points, while the Nikkei and FTSE 100 also posted strong results, signaling investor confidence in the new trade landscape."
+    },
+    {
+        "id": 4,
+        "title": "NASA's Mars Rover 'Endurance' Confirms Presence of Subsurface Brine",
+        "date": "2025-07-21",
+        "content": "NASA scientists are celebrating today after the Endurance rover successfully drilled into the Martian subsurface and confirmed the presence of liquid brine. This landmark discovery significantly increases the possibility that microbial life could exist, or have once existed, on the Red Planet."
+    },
+    {
+        "id": 5,
+        "title": "FDA Grants Full Approval for New Alzheimer's Gene Therapy",
+        "date": "2025-07-21",
+        "content": "The U.S. Food and Drug Administration has granted full approval for 'CogniClear,' a revolutionary gene therapy treatment for early-stage Alzheimer's disease. Clinical trials showed the one-time treatment halted cognitive decline in 60% of patients, offering new hope to millions."
+    },
+    {
+        "id": 6,
+        "title": "Automotive Giant 'Stellara' Unveils First Commercially Available Flying Car",
+        "date": "2025-07-21",
+        "content": "At a major expo in Dubai, automotive manufacturer Stellara unveiled the 'Stellara AirCruiser,' the first flying car to be made commercially available. With a price tag of $750,000, the hybrid electric vehicle can travel up to 200 miles on a single charge, both on roads and in the air."
+    },
+    {
+        "id": 7,
+        "title": "Breakthrough in Fusion Energy Achieved at ITER",
+        "date": "2025-07-21",
+        "content": "The international ITER project in France announced a major breakthrough today, achieving a sustained fusion reaction that produced a net energy gain for over 60 seconds. Scientists are calling this a pivotal moment in the quest for clean, limitless energy."
+    },
+    {
+        "id": 8,
+        "title": "'The Last Librarian' Wins Prestigious Booker Prize",
+        "date": "2025-07-21",
+        "content": "Author Amelia Vance's dystopian novel, 'The Last Librarian,' has been awarded the 2025 Booker Prize. The judges praised the book for its 'hauntingly beautiful prose and its timely exploration of knowledge and censorship in the digital age.'"
+    },
+    {
+        "id": 9,
+        "title": "Central African Federation Formed to Boost Economic and Political Stability",
+        "date": "2025-07-21",
+        "content": "Leaders from five Central African nations have signed a treaty to form the Central African Federation (CAF). The new political and economic union aims to streamline trade, improve regional security, and create a common currency to foster development."
+    },
+    {
+        "id": 10,
+        "title": "Lab-Grown Steak Gets Regulatory Approval in European Union",
+        "date": "2025-07-21",
+        "content": "The European Food Safety Authority has officially approved the sale of lab-grown beef steak from 'Eden Foods.' This marks the first time a cultivated meat product of this complexity has been approved in the EU, paving the way for a new, more sustainable protein source."
+    },
+    {
+        "id": 11,
+        "title": "Archaeologists Discover Lost City in the Amazon Rainforest",
+        "date": "2025-07-21",
+        "content": "Using advanced LiDAR technology, a team of international archaeologists has uncovered the ruins of a large, pre-Columbian city deep within the Amazon rainforest in Brazil. The site contains evidence of sophisticated urban planning, agriculture, and a complex network of roads."
+    },
+    {
+        "id": 12,
+        "title": "Tokyo's Maglev Train Completes First Public Run, Reaching 603 km/h",
+        "date": "2025-07-21",
+        "content": "The Chuo Shinkansen, Japan's new magnetic levitation train line, completed its first journey with public passengers today between Tokyo and Nagoya. The train reached a top speed of 603 km/h (375 mph), making it the fastest public rail service in the world."
+    },
+    {
+        "id": 13,
+        "title": "Artificial Intelligence Creates Masterpiece, Sparking Art World Debate",
+        "date": "2025-07-21",
+        "content": "A painting generated by an AI named 'Phidias' has been sold at a Christie's auction for $5.2 million. The piece, titled 'Electric Dreams,' has been hailed by some critics as a masterpiece, while others debate whether art created by a non-human can be considered true art."
+    },
+    {
+        "id": 14,
+        "title": "Global Shortage of Helium Threatens Medical and Tech Industries",
+        "date": "2025-07-21",
+        "content": "A new report from the International Gas Union warns of a critical global shortage of helium. The dwindling supply threatens essential applications, from MRI scanners in hospitals to the manufacturing of semiconductors and fiber optics, prompting calls for urgent conservation and recycling efforts."
+    },
+    {
+        "id": 15,
+        "title": "E-Sports League 'Nexus' Sells Broadcast Rights for Record $1 Billion",
+        "date": "2025-07-21",
+        "content": "The global e-sports organization 'Nexus Champions League' has sold its exclusive broadcasting rights to a major streaming platform in a record-breaking deal valued at over $1 billion. The five-year contract underscores the explosive growth and mainstream acceptance of competitive gaming."
+    },
+    {
+        "id": 16,
+        "title": "Universal Flu Vaccine Shows 95% Efficacy in Final Human Trials",
+        "date": "2025-07-21",
+        "content": "BioNetic Pharmaceuticals announced today that its universal flu vaccine candidate, VaxAll, demonstrated 95% efficacy against all major influenza strains in its Phase 3 clinical trial. The company plans to seek emergency use authorization from global health regulators within the next month."
+    },
+    {
+        "id": 17,
+        "title": "New York Stock Exchange Experiences 'Flash Crash' Due to Algorithmic Error",
+        "date": "2025-07-21",
+        "content": "The NYSE experienced a brief but severe 'flash crash' this morning, with the Dow Jones Industrial Average plunging 1,500 points in minutes before recovering. Regulators have traced the event to a runaway algorithm from a major quantitative hedge fund, prompting new calls for oversight."
+    },
+    {
+        "id": 18,
+        "title": "Decentralized Internet Project 'Aether' Launches Public Beta",
+        "date": "2025-07-21",
+        "content": "The Aether Foundation has launched the public beta of its decentralized, peer-to-peer internet protocol. The project aims to create a more open, censorship-resistant web by removing reliance on centralized servers and service providers."
+    },
+    {
+        "id": 19,
+        "title": "UK and EU Sign New 'Windsor Framework II' on Financial Services",
+        "date": "2025-07-21",
+        "content": "After months of tense negotiations, the United Kingdom and the European Union have signed a landmark agreement on financial services. The 'Windsor Framework II' restores some UK access to the EU market in exchange for alignment with certain European regulations."
+    },
+    {
+        "id": 20,
+        "title": "China's Tiangong Space Station Welcomes First International Astronaut Crew",
+        "date": "2025-07-21",
+        "content": "The Tiangong space station made history today by welcoming its first crew of international astronauts, including members from the European Space Agency and the United Arab Emirates. The mission marks a new era of space cooperation led by the China National Space Administration."
+    },
+    {
+        "id": 21,
+        "title": "Ocean Cleanup Operation Removes First 10,000 Tons of Plastic from Pacific Gyre",
+        "date": "2025-07-21",
+        "content": "The 'Oceanus' project, the largest ocean cleanup initiative in history, announced it has successfully extracted and returned to port its first 10,000 metric tons of plastic waste from the Great Pacific Garbage Patch. The material will be processed into recycled goods."
+    },
+    {
+        "id": 22,
+        "title": "Retail Giant 'ShopSphere' to Replace 30% of Cashiers with AI Kiosks",
+        "date": "2025-07-21",
+        "content": "Global retailer ShopSphere announced a major automation drive, planning to replace 30% of its human cashiers with fully automated AI-powered checkout kiosks by 2027. The move is expected to cut operational costs but has raised concerns about job displacement."
+    },
+    {
+        "id": 23,
+        "title": "The Louvre Museum Digitizes Entire Collection for VR Viewing",
+        "date": "2025-07-21",
+        "content": "The Louvre in Paris has completed a monumental five-year project to digitize its entire collection. Art lovers from around the world can now take immersive virtual reality tours of the museum and view masterpieces like the Mona Lisa up close from their own homes."
+    },
+    {
+        "id": 24,
+        "title": "Scientists 3D-Print Functional Human Heart Valve from Patient's Cells",
+        "date": "2025-07-21",
+        "content": "Researchers at the Swiss Federal Institute of Technology have successfully 3D-printed a living, functional human heart valve using a patient's own cells. This breakthrough eliminates the risk of immune rejection and could revolutionize cardiovascular surgery."
+    },
+    {
+        "id": 25,
+        "title": "Mumbai Mavericks Win Inaugural Global Cricket League Championship",
+        "date": "2025-07-21",
+        "content": "The Mumbai Mavericks defeated the London Royals in a thrilling final to become the first-ever champions of the Global Cricket League (GCL). The tournament, which featured city-based franchises from six different countries, drew massive television audiences worldwide."
+    },
+    {
+        "id": 26,
+        "title": "Massive Drought in South America Impacts Global Coffee and Soybean Prices",
+        "date": "2025-07-21",
+        "content": "The worst drought in 50 years is currently devastating agricultural regions in Brazil and Argentina. The resulting crop failures have caused global prices for coffee and soybeans to skyrocket, with fears of further inflation in food markets."
+    },
+    {
+        "id": 27,
+        "title": "Augmented Reality Contact Lenses by 'Oculon' Receive FDA Approval",
+        "date": "2025-07-21",
+        "content": "The FDA has approved the 'Oculon Lens,' the first augmented reality smart contact lens. The device can display information directly in the user's field of vision and will initially be marketed to professionals in surgery and logistics before a consumer release."
+    },
+    {
+        "id": 28,
+        "title": "India's Central Bank Launches Official Digital Rupee",
+        "date": "2025-07-21",
+        "content": "The Reserve Bank of India (RBI) has officially launched its Central Bank Digital Currency (CBDC), the 'e-Rupee.' The digital currency will coexist with physical cash and is aimed at improving the efficiency of transactions and reducing settlement risk."
+    },
+    {
+        "id": 29,
+        "title": "CRISPR Therapy Reverses Hereditary Blindness in Landmark Study",
+        "date": "2025-07-21",
+        "content": "A study published in 'Nature Medicine' details the successful use of a CRISPR-Cas9 gene-editing therapy to reverse Leber congenital amaurosis, a form of hereditary blindness, in a small cohort of pediatric patients. All participants showed significant improvement in vision."
+    },
+    {
+        "id": 30,
+        "title": "Japan Officially Amends Pacifist Constitution",
+        "date": "2025-07-21",
+        "content": "In a historic and controversial move, Japan's Diet has officially passed an amendment to Article 9 of its post-war constitution. The change allows for the maintenance of a formal military for 'collective self-defense,' marking a significant shift in the country's defense policy."
+    },
+    {
+        "id": 31,
+        "title": "Electric Aviation Startup 'E-Wing' Completes First Commercial Passenger Flight",
+        "date": "2025-07-21",
+        "content": "E-Wing Aerospace completed the world's first commercial passenger flight on a fully electric aircraft, flying 19 passengers from London to Paris. The company aims to make short-haul air travel emissions-free by 2035."
+    },
+    {
+        "id": 32,
+        "title": "Global Carbon Capture Facilities Reach New Milestone",
+        "date": "2025-07-21",
+        "content": "The Global CCS Institute reported that carbon capture and storage (CCS) facilities around the world have now reached the milestone of sequestering 100 megatons of CO2 annually, equivalent to taking 22 million cars off the road. However, experts say the pace must accelerate."
+    },
+    {
+        "id": 33,
+        "title": "Deep-Sea Drone Discovers Six New Species in Mariana Trench",
+        "date": "2025-07-21",
+        "content": "An autonomous deep-sea drone operated by the Schmidt Ocean Institute has discovered six previously unknown species in the Mariana Trench, including a translucent snailfish and a giant amphipod. The findings highlight how much of the deep ocean remains unexplored."
+    },
+    {
+        "id": 34,
+        "title": "Previously Unknown Mozart Symphony Authenticated and Performed",
+        "date": "2025-07-21",
+        "content": "Musicologists have authenticated a symphony discovered in a Prague archive as a lost work by Wolfgang Amadeus Mozart. The piece, now cataloged as Symphony No. 42, was performed for the first time in over 200 years by the Vienna Philharmonic."
+    },
+    {
+        "id": 35,
+        "title": "Formula 1 Announces First-Ever Race in Africa",
+        "date": "2025-07-21",
+        "content": "Formula 1 has officially announced that the 2026 racing calendar will include the first-ever African Grand Prix, to be held at the Kyalami Circuit in South Africa. The move marks the sport's return to the continent for the first time since 1993."
+    },
+    {
+        "id": 36,
+        "title": "Brain-Computer Interface Allows Paralyzed Man to Type via Thought",
+        "date": "2025-07-21",
+        "content": "A man paralyzed from the neck down has been able to type on a computer at a rate of 90 characters per minute simply by thinking about handwriting. The breakthrough, developed by Stanford University, uses a high-density microelectrode array implanted in the brain."
+    },
+    {
+        "id": 37,
+        "title": "'Cyber Accord' Signed to Establish Norms for Digital Warfare",
+        "date": "2025-07-21",
+        "content": "Fifty nations, including the US, China, and Russia, have signed the 'Geneva Cyber Accord,' the first international treaty establishing rules of engagement for cyber warfare. The accord bans cyberattacks on critical civilian infrastructure like hospitals and power grids."
+    },
+    {
+        "id": 38,
+        "title": "Global Real Estate Market Shows Signs of Cooling",
+        "date": "2025-07-21",
+        "content": "After a decade-long boom, major real estate markets from Sydney to Toronto are showing signs of cooling. Analysts at Goldman Sachs cite rising interest rates and post-pandemic shifts in housing demand as key factors behind the slowdown."
+    },
+    {
+        "id": 39,
+        "title": "AI Diagnostic Tool Outperforms Human Radiologists in Study",
+        "date": "2025-07-21",
+        "content": "A new AI diagnostic tool developed by Google Health has proven more accurate than a team of human radiologists in identifying early-stage lung cancer from CT scans. The study, published in The Lancet, could transform medical imaging and early diagnosis."
+    },
+    {
+        "id": 40,
+        "title": "Quantum Computing Firm 'QuantumLeap' Goes Public in Record IPO",
+        "date": "2025-07-21",
+        "content": "Quantum computing startup QuantumLeap debuted on the Nasdaq today in one of the most anticipated IPOs of the year. The company, which is developing a fault-tolerant quantum processor, raised $5 billion and reached a valuation of over $100 billion."
+    },
+    {
+        "id": 41,
+        "title": "Vertical Farming Company 'AeroHarvest' Builds World's Largest Facility",
+        "date": "2025-07-21",
+        "content": "AeroHarvest has opened the world's largest indoor vertical farm in the desert outside of Dubai. The 3-million-square-foot facility will grow over 2 million pounds of leafy greens annually using 95% less water than traditional agriculture."
+    },
+    {
+        "id": 42,
+        "title": "Antarctica's Thwaites 'Doomsday' Glacier Shows Accelerated Retreat",
+        "date": "2025-07-21",
+        "content": "New satellite data reveals that the Thwaites Glacier in Antarctica, also known as the 'Doomsday Glacier,' is retreating at a faster rate than previously modeled. Its collapse could raise global sea levels by more than half a meter, posing a severe threat to coastal cities."
+    },
+    {
+        "id": 43,
+        "title": "Major Film Studio 'Celestial Pictures' Acquired by Tech Giant 'OmniCorp'",
+        "date": "2025-07-21",
+        "content": "In a move that blurs the line between tech and entertainment, OmniCorp has acquired the legendary film studio Celestial Pictures for $60 billion. The acquisition gives OmniCorp a vast library of content for its streaming service, 'OmniFlix.'"
+    },
+    {
+        "id": 44,
+        "title": "Self-Driving Trucks Begin Cross-Country Commercial Routes in US",
+        "date": "2025-07-21",
+        "content": "Autonomous trucking company 'Highway Haulers' has launched its first fully-autonomous commercial freight routes between Los Angeles and New York. While a human safety driver is present, the trucks handle 98% of the highway driving."
+    },
+    {
+        "id": 45,
+        "title": "World's First 'Net-Zero' City Powers Up in Saudi Arabia",
+        "date": "2025-07-21",
+        "content": "The first phase of 'Neom,' the ambitious futuristic city project in Saudi Arabia, is now operational and powered entirely by renewable energy. The city features advanced infrastructure and is designed to be a hub for innovation and sustainable living."
+    },
+    {
+        "id": 46,
+        "title": "Hydrogen-Powered Ferry Service Launches in Norway",
+        "date": "2025-07-21",
+        "content": "Norway has launched the world's first high-speed ferry service powered entirely by liquid hydrogen. The vessel, named 'Sea-Zero,' will operate along the country's rugged coastline, producing only water as a byproduct and marking a key step in decarbonizing maritime transport."
+    },
+    {
+        "id": 47,
+        "title": "Asteroid Mining Mission Successfully Returns with Platinum Samples",
+        "date": "2025-07-21",
+        "content": "The 'Psyche II' mission, a joint venture between NASA and Deep Space Industries, has successfully returned to Earth with the first-ever significant samples harvested from a metallic asteroid. The cargo contains high concentrations of platinum and other precious metals."
+    },
+    {
+        "id": 48,
+        "title": "Synthetic Blood Substitute Approved for Emergency Transfusions",
+        "date": "2025-07-21",
+        "content": "After decades of research, a synthetic oxygen-carrying blood substitute called 'HemoPure' has received approval for emergency use when donated blood is unavailable. The product has a long shelf life and is universally compatible, which could save countless lives in trauma situations."
+    },
+    {
+        "id": 49,
+        "title": "Universal Basic Income Pilot Program in Canada Shows Positive Results",
+        "date": "2025-07-21",
+        "content": "A five-year universal basic income (UBI) pilot program in a Canadian province has concluded, with initial reports showing significant improvements in participants' health, education, and entrepreneurship, alongside a reduction in poverty and hospital visits."
+    },
+    {
+        "id": 50,
+        "title": "World Health Organization Adds 'Gaming Disorder' to Disease Classification",
+        "date": "2025-07-21",
+        "content": "The WHO has officially included 'gaming disorder' in its International Classification of Diseases (ICD). The designation is intended to help identify and treat individuals whose gaming habits significantly impair their personal, family, social, educational, or occupational functioning."
+    },
+    {
+        "id": 51,
+        "title": "Gravitational Wave Observatory Detects Black Hole-Neutron Star Merger",
+        "date": "2025-07-21",
+        "content": "The LIGO-Virgo-KAGRA collaboration has detected gravitational waves from the merger of a black hole and a neutron star for the first time. This rare cosmic event provides a new way to test Einstein's theory of general relativity and understand extreme physics."
+    },
+    {
+        "id": 52,
+        "title": "3D-Printed School Constructed in Rural Africa in Under a Week",
+        "date": "2025-07-21",
+        "content": "Non-profit 'Build Up' has used a massive 3D printer to construct a new school in a rural Malawian village in just five days. The technique dramatically reduces costs and construction time, offering a new solution for building infrastructure in underserved areas."
+    },
+    {
+        "id": 53,
+        "title": "Global Plastic Treaty Negotiations Stall Over Production Caps",
+        "date": "2025-07-21",
+        "content": "International negotiations in Nairobi for a legally binding global plastic treaty have stalled. Major disagreements have arisen between nations advocating for a cap on virgin plastic production and those focusing solely on recycling and waste management."
+    },
+    {
+        "id": 54,
+        "title": "Russia Completes Power of Siberia 2 Gas Pipeline to China",
+        "date": "2025-07-21",
+        "content": "Gazprom announced the completion of the Power of Siberia 2 gas pipeline, significantly increasing Russia's natural gas export capacity to China. The project marks a major pivot in global energy flows, strengthening economic ties between Moscow and Beijing."
+    },
+    {
+        "id": 55,
+        "title": "First Human Head Transplant Patient Responds to Stimuli",
+        "date": "2025-07-21",
+        "content": "In a highly controversial and ethically fraught procedure, surgeons in a private research facility claim the recipient of the world's first human head transplant is showing basic neurological responses. The medical community remains deeply divided and skeptical."
+    },
+    {
+        "id": 56,
+        "title": "Last Known Monarch of an Indigenous Tribe Passes Away in Brazil",
+        "date": "2025-07-21",
+        "content": "The last known monarch of the uncontacted Awá tribe in Brazil has passed away, a somber milestone for indigenous rights and cultural preservation. Anthropologists fear the tribe's unique language and traditions may now be lost forever."
+    },
+    {
+        "id": 57,
+        "title": "'Sonic Boom' supersonic passenger jet makes debut flight",
+        "date": "2025-07-21",
+        "content": "Aviation startup 'Boom Supersonic' successfully completed the first test flight of its 'Overture' passenger jet. The aircraft is designed to fly at twice the speed of sound, promising to cut travel times, like New York to London, to just 3.5 hours."
+    },
+    {
+        "id": 58,
+        "title": "US Federal Reserve hints at digital dollar pilot program",
+        "date": "2025-07-21",
+        "content": "The Chairman of the Federal Reserve suggested that a pilot program for a US Central Bank Digital Currency (CBDC) could be launched within the next year. The announcement caused a dip in the value of several major cryptocurrencies."
+    },
+    {
+        "id": 59,
+        "title": "New 'smart fabric' can monitor wearer's vital signs",
+        "date": "2025-07-21",
+        "content": "Engineers at MIT have developed a 'smart fabric' with embedded sensors that can continuously monitor the wearer's heart rate, respiratory rate, and temperature. The technology could be woven into everyday clothing for health and fitness tracking."
+    },
+    {
+        "id": 60,
+        "title": "Lost Fleet of Spanish Galleons Discovered Off Colombian Coast",
+        "date": "2025-07-21",
+        "content": "Marine archaeologists have discovered a fleet of three 17th-century Spanish galleons off the coast of Colombia, believed to be part of the same fleet as the famed San José. The wrecks are expected to contain billions of dollars in treasure and historical artifacts."
+    },
+    {
+        "id": 61,
+        "title": "World's First Open-Air Carbon Capture Plant Opens in Iceland",
+        "date": "2025-07-21",
+        "content": "Climeworks has opened its third and largest direct air capture plant, 'Mammoth,' in Iceland. The facility will suck CO2 directly from the atmosphere and sequester it underground in basalt rock, turning it into stone."
+    },
+    {
+        "id": 62,
+        "title": "Global Food Corporation 'AgriGen' Releases Drought-Resistant Wheat",
+        "date": "2025-07-21",
+        "content": "AgriGen has announced the commercial release of a new genetically engineered wheat strain that requires 40% less water to grow. The company claims this will be a crucial tool for ensuring food security in the face of climate change-induced droughts."
+    },
+    {
+        "id": 63,
+        "title": "Holographic Telepresence Meetings Become a Reality for Fortune 500 Companies",
+        "date": "2025-07-21",
+        "content": "Tech company 'Portal' has rolled out its holographic communication systems to its first 50 enterprise clients. The technology allows for photorealistic, life-sized 3D holograms of individuals to be projected into a room for meetings, eliminating the need for business travel."
+    },
+    {
+        "id": 64,
+        "title": "Microplastics Found in Human Brain Tissue for the First Time",
+        "date": "2025-07-21",
+        "content": "A new study has detected microplastic particles in human brain tissue for the first time, raising urgent questions about the potential neurological impacts of plastic pollution. Researchers found the particles had crossed the highly protective blood-brain barrier."
+    },
+    {
+        "id": 65,
+        "title": "African Union Launches Single Air Transport Market",
+        "date": "2025-07-21",
+        "content": "The African Union has officially launched the Single African Air Transport Market (SAATM), creating a unified air transport market across the continent. The 'open skies' policy is expected to lower airfares, boost tourism, and foster economic integration."
+    },
+    {
+        "id": 66,
+        "title": "Los Angeles Dodgers Win the 2025 World Series",
+        "date": "2025-07-21",
+        "content": "The Los Angeles Dodgers have won the 2025 MLB World Series, defeating the New York Yankees in a dramatic seven-game series. The victory marks the Dodgers' first championship in five years."
+    },
+    {
+        "id": 67,
+        "title": "Perovskite Solar Cells Reach Record 30% Efficiency",
+        "date": "2025-07-21",
+        "content": "Scientists at Oxford University have achieved a record 30% conversion efficiency for perovskite-on-silicon tandem solar cells. This breakthrough makes the cheaper, more flexible perovskite technology a serious competitor to traditional silicon cells."
+    },
+    {
+        "id": 68,
+        "title": "New Zealand Grants Legal Personhood to a River System",
+        "date": "2025-07-21",
+        "content": "Following the precedent set by the Whanganui River, the New Zealand government has granted legal personhood to the Clutha River system. The river now has its own legal rights and interests, which can be represented in court by appointed guardians."
+    },
+    {
+        "id": 69,
+        "title": "Global Minimum Corporate Tax Comes Into Effect",
+        "date": "2025-07-21",
+        "content": "A landmark global agreement to enforce a minimum corporate tax rate of 15% has officially come into effect today for the 140 signatory countries. The move aims to end the practice of multinational corporations shifting profits to low-tax havens."
+    },
+    {
+        "id": 70,
+        "title": "Virtual Reality Movie 'ECHO' Wins Top Prize at Cannes Film Festival",
+        "date": "2025-07-21",
+        "content": "For the first time in its history, the Cannes Film Festival has awarded its top prize, the Palme d'Or, to a full-length virtual reality film. 'ECHO,' directed by visionary artist Synthia Moreau, is an interactive experience that captivated the jury."
+    },
+    {
+        "id": 71,
+        "title": "Solid-State Battery Technology for EVs Ready for Mass Production",
+        "date": "2025-07-21",
+        "content": "Battery manufacturer 'QuantumScape' has announced its solid-state lithium-metal batteries are now ready for mass production. The new batteries promise a 500-mile range for electric vehicles and a charging time of just 15 minutes."
+    },
+    {
+        "id": 72,
+        "title": "Arctic Shipping Routes Open for Record Duration Due to Ice Melt",
+        "date": "2025-07-21",
+        "content": "The Northern Sea Route along Russia's Arctic coast has remained open for shipping for a record 150 days this year, a direct consequence of retreating sea ice. While economically beneficial for shipping, scientists warn it is a dire sign of climate change."
+    },
+    {
+        "id": 73,
+        "title": "AI successfully negotiates a complex multi-party peace treaty in simulation",
+        "date": "2025-07-21",
+        "content": "An advanced AI developed by the Cambridge Centre for Strategic Studies has successfully negotiated a complex, multi-issue peace treaty in a hyper-realistic simulation involving multiple human role-players. The AI found novel compromises that human negotiators had missed."
+    },
+    {
+        "id": 74,
+        "title": "Ancient Roman Villa Discovered Beneath a Supermarket in Rome",
+        "date": "2025-07-21",
+        "content": "Construction workers digging the foundations for a new supermarket in a Roman suburb have unearthed a perfectly preserved Roman villa from the 2nd century AD. The site includes intricate mosaics and frescoes that have been hidden for nearly two millennia."
+    },
+    {
+        "id": 75,
+        "title": "Mexico City Inaugurates Massive Water Recycling System to Combat Shortages",
+        "date": "2025-07-21",
+        "content": "To combat chronic water shortages, Mexico City has inaugurated one of the world's largest wastewater recycling and rainwater harvesting systems. The project aims to provide up to 40% of the megacity's water needs and reduce reliance on over-strained aquifers."
+    }
+]

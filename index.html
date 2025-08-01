@@ -3,34 +3,74 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI News Feed</title>
+
     <link rel="stylesheet" href="style.css">
+    <title>AI News Feed</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
+<body class="bg-slate-100 font-sans text-slate-800">
 
-    <header>
-        <h1>Latest News</h1>
-        <div class="search-container">
-            <input type="text" id="searchInput" placeholder="Search by title or topic...">
-        </div>
-    </header>
+    <!-- Main container for the whole application -->
+    <div class="container mx-auto max-w-4xl p-4 md:p-8">
 
-    <main>
-        <div id="news-list-container">
-            <p class="loading-message">Fetching latest news...</p>
-        </div>
+        <header class="text-center mb-8">
+            <h1 class="text-4xl font-bold text-slate-900 mb-4">Latest News</h1>
+            <div class="search-container">
+                <!-- A modern-looking search bar -->
+                <input type="text" id="searchInput" placeholder="Search by title or topic..." class="w-full max-w-lg mx-auto p-3 border border-slate-300 rounded-full shadow-sm focus:ring-2 focus:ring-sky-500 focus:outline-none transition">
+            </div>
+        </header>
 
-        <div id="news-detail-container" class="hidden">
-            <button id="back-button">&larr; Back to News List</button>
-            <article id="news-detail-content"></article>
-            <div id="related-news-container">
-                <h2>Related News</h2>
-                <div id="related-news-list"></div>
+        <main>
+            <!-- This is where the list of news articles will go -->
+            <div id="news-list-container" class="space-y-6">
+                <p class="loading-message text-center text-slate-500 text-lg">Fetching latest news...</p>
+            </div>
+
+            <!-- This section is hidden at first. It will show the details of a single article -->
+            <div id="news-detail-container" class="hidden">
+                <!-- A clean back button -->
+                <button id="back-button" class="mb-6 bg-sky-600 text-white font-semibold px-4 py-2 rounded-lg shadow-md hover:bg-sky-700 transition-colors duration-300 flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z" clip-rule="evenodd" />
+                    </svg>
+                    Back to News List
+                </button>
+                
+                <!-- The detailed article content will be placed here -->
+                <article id="news-detail-content" class="bg-white p-6 sm:p-8 rounded-xl shadow-lg prose max-w-none">
+                    <!-- The JS will populate this section -->
+                </article>
+                
+                <!-- Related news section, styled to be clean -->
+                <div id="related-news-container" class="mt-12">
+                    <h2 class="text-2xl font-bold border-b border-slate-200 pb-3 mb-6">Related News</h2>
+                    <div id="related-news-list" class="space-y-6">
+                        <!-- Related news items will be injected here by JS -->
+                    </div>
+                </div>
+            </div>
+        </main>
+
+    </div> 
+
+    <script src="script.js"></script>
+
+    <!-- Template for a news item card (used by JavaScript) -->
+    <template id="news-item-template">
+        <div class="news-item bg-white p-6 rounded-xl shadow-md cursor-pointer transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+            <h2 class="text-xl font-bold text-slate-900 mb-2"></h2>
+            <p class="date text-sm text-slate-500 mb-4"></p>
+            <div class="tags-container space-y-2">
+                <!-- Tags will be added here if needed -->
             </div>
         </div>
-    </main>
-
-    <script src="script.js" defer></script>
+    </template>
+    
+    <template id="tag-template">
+        <span class="tag inline-block rounded-full px-3 py-1 text-xs font-semibold"></span>
+    </template>
 
 </body>
 </html>
