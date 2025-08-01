@@ -1,0 +1,123 @@
+/* Basic styling for the whole page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #444;
+}
+
+.search-container input {
+    width: 80%;
+    max-width: 400px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    font-size: 16px;
+}
+
+/* Styling for each news item in the list */
+.news-item {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    transition: box-shadow 0.3s ease;
+}
+
+.news-item:hover {
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.news-item h2 {
+    margin-top: 0;
+    color: #0056b3;
+}
+
+.news-item .date {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+/* Styling for the topic and entity tags */
+.tags-container .tag {
+    display: inline-block;
+    padding: 5px 10px;
+    margin: 5px 5px 5px 0;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+.tags-container .topic {
+    background-color: #e7f3ff;
+    color: #0056b3;
+}
+
+.tags-container .entity {
+    background-color: #e2fdf5;
+    color: #0d6efd;
+}
+
+/* Styling for the detailed news view */
+#news-detail-container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+#news-detail-content h1 {
+    color: #333;
+}
+
+#news-detail-content .date {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+#news-detail-content p {
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+#back-button {
+    background-color: #555;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+#back-button:hover {
+    background-color: #333;
+}
+
+#related-news-container {
+    margin-top: 40px;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+.loading-message {
+    text-align: center;
+    color: #777;
+    font-size: 18px;
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI News Feed</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Latest News</h1>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search by title or topic...">
+        </div>
+    </header>
+
+    <main>
+        <div id="news-list-container">
+            <p class="loading-message">Fetching latest news...</p>
+        </div>
+
+        <div id="news-detail-container" class="hidden">
+            <button id="back-button">&larr; Back to News List</button>
+            <article id="news-detail-content"></article>
+            <div id="related-news-container">
+                <h2>Related News</h2>
+                <div id="related-news-list"></div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js" defer></script>
+
+</body>
+</html>
